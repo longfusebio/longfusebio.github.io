@@ -1,0 +1,18 @@
+/* Email sign-up, join page and privacy page. Loaded only when a sign-up or counter is set in stories.json */
+.signup{border-top:4px solid var(--text);padding-top:22px;max-width:640px}
+.signup h2{font-size:clamp(28px,3.2vw,38px)}
+.signup>p{margin-top:12px;max-width:52ch}
+.signup form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;margin-top:20px}
+.signup label{grid-column:1/-1;font-weight:600;font-size:16px}
+.signup input{font:500 17px Inter,sans-serif;min-height:52px;padding:0 14px;border:2px solid var(--text);border-radius:8px;background:var(--bg);color:var(--text);width:100%}
+.signup button{font:600 16px Inter,sans-serif;border:0;min-height:52px;cursor:pointer}
+.signup .small{font-size:15px;line-height:1.5;color:var(--mute)}
+.home-signup{padding-bottom:clamp(48px,7vw,88px)}
+.ask .wrap.stack{display:block}
+.ask .also{font-size:16px;margin-top:18px}
+.page{padding-block:clamp(40px,6vw,80px)}
+.page h1{font-size:clamp(40px,6vw,72px);max-width:16ch}
+.page h2{font:600 19px/1.4 Inter,sans-serif;letter-spacing:0;margin-top:32px}
+.page .body p,.page .body ul{max-width:62ch;margin-top:10px}
+.page .signup{margin-top:32px}.page .signup h2{display:none}
+@media(max-width:480px){.signup form{grid-template-columns:minmax(0,1fr)}.signup button{justify-content:center}}
