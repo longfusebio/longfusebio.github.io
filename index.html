@@ -16,6 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css?v=7">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="stylesheet" href="css/signup.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +26,7 @@
   <nav aria-label="Main">
     <a href="index.html#stories">Stories</a>
     <a href="index.html#about">About</a>
-    <a class="follow" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow</a>
+    <a class="follow" data-join href="join/">Sign up</a>
   </nav>
   <div class="burnline" aria-hidden="true"><i class="rest"></i><i class="spark"></i></div>
 </header>
@@ -43,6 +45,10 @@
     <p class="go" aria-hidden="true">Read the story</p>
   </article>
 </section>
+<div class="wrap home-signup"><section class="signup" aria-labelledby="home-email-t"><h2 id="home-email-t">One email a week</h2>
+  <p>What moved from lab to market, who paid for it, and what’s due next. About three minutes, with every source linked.</p>
+  <form action="https://app.kit.com/forms/10377451/subscriptions" method="post"><label for="home-email">Your email</label><input id="home-email" type="email" name="email_address" autocomplete="email" required><button class="btn" type="submit">Sign up free</button></form>
+  <p class="small">You’ll get an email asking you to confirm. Unsubscribe any time. <a href="privacy.html">Privacy</a></p></section></div>
 <section id="stories" class="wrap list"><h2>More stories</h2><article class="item"><p class="meta"><b>The News</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/galleri-blood-test.html">Would you pay $799 for a blood test that misses two in three cancers?</a></h3><p class="intro">The FDA has just approved one. It’s called Galleri, and it isn’t as silly as it sounds.</p></article><article class="item"><p class="meta"><b>How It Works</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/cvr-explained.html">A $6.4B payout vanished because a drug was 36 days late</a></h3><p class="intro">It’s called a CVR, and there’s one inside AstraZeneca’s newest deal.</p></article><div class="plain"><article class="row"><p class="meta"><b>The News</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/zaynich-wockhardt.html">Why did Wockhardt spend 20 years on antibiotics when bigger companies quit?</a></h3></article><article class="row"><p class="meta"><b>The News</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/glemway-two-hormones.html">Five things to know about Glemway, the two-hormone weight-loss shot</a></h3></article><article class="row"><p class="meta"><b>How It Works</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/business-of-glp1s.html">Zepbound’s sales rose 49% in a year of price cuts</a></h3></article><article class="row"><p class="meta"><b>The News</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/astrazeneca-rhythm.html">AstraZeneca has agreed to pay $10.1B for a drug most people will never need</a></h3></article><article class="row"><p class="meta"><b>How It Works</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/programming-cells.html">The malaria drug that yeast could make, and a plant could make cheaper</a></h3></article><article class="row"><p class="meta"><b>How It Works</b><time datetime="2026-12-23">23 Dec 2026</time><span>1 min read</span></p><h3><a href="stories/biotech-startup-money-2026.html">Nearly a third of biotech’s startup money went to one company</a></h3></article></div></section>
 <section class="topics wrap"><h2>What I cover</h2><ul><li><a href="topics/news.html"><b>The News</b><span>Deals, approvals and trial results, and who wins or loses.</span></a></li><li><a href="topics/how.html"><b>How It Works</b><span>The business side explained: funding, pricing, patents, deal terms.</span></a></li><li><a href="topics/wild.html"><b>Wild Bets</b><span>Startups trying things that sound impossible, and what has to go right.</span></a></li></ul></section>
 <section class="about" id="about"><div class="wrap about-in">
@@ -54,7 +60,7 @@
     <p>Drugs that make it take 10.5 years on average to get from their first human trial to approval (<a href="https://go.bio.org/rs/490-EHZ-999/images/ClinicalDevelopmentSuccessRates2011_2020.pdf" target="_blank" rel="noopener">BIO, 2011–2020</a>). That’s a long fuse. I follow it.</p>
     <h3>How I work</h3>
     <p>Every story links to its sources, starting with the original document where there is one. “Why it matters” and “My read” are my opinion. I won’t tell you what to buy, sell or take. If I’ve got something wrong, <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">message me</a> and I’ll correct it.</p>
-    <p class="cta"><a class="btn" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow on Instagram</a></p>
+    <p class="cta"><a class="btn" data-join href="join/">Get the weekly email</a></p>
   </div>
 </div></section>
 </main>
@@ -63,12 +69,14 @@
     <p class="big">Long Fuse</p>
     <div class="foot-row">
       <p>From lab to market</p>
-      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a></p>
+      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a> <a href="privacy.html">Privacy</a></p>
       <p>© 2026</p>
     </div>
     <p class="fine">For information only. Not medical or investment advice.</p>
   </div>
 </footer>
 <script src="js/main.js?v=7"></script>
+<script src="js/signup.js?v=7"></script>
+<script data-goatcounter="https://longfuse.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
