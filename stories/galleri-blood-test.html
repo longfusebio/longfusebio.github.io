@@ -16,6 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=7">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="stylesheet" href="../css/signup.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +26,7 @@
   <nav aria-label="Main">
     <a href="../index.html#stories">Stories</a>
     <a href="../index.html#about">About</a>
-    <a class="follow" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow</a>
+    <a class="follow" data-join href="../join/">Sign up</a>
   </nav>
   <div class="burnline" aria-hidden="true"><i class="rest"></i><i class="spark"></i></div>
 </header>
@@ -35,10 +37,13 @@
   <p class="intro">The FDA has just approved one. It’s called Galleri, and it isn’t as silly as it sounds.</p>
   <p class="matters"><b>Why it matters</b> Most cancers have no routine screening test at all. Finding some of them is new. But a clear result can’t tell you that you’re cancer-free.</p>
   <section class="journey"><h2>How far along this one is</h2><div class="line" style="--at:0.250;--down:0.233"><i class="rest"></i><i class="spark"></i></div><ol><li><b>FDA approval</b><span>15 Dec 2026</span></li><li><b>Wide insurance cover</b><span>Not settled</span></li><li><b>Proof it saves lives</b><span>Not shown yet</span></li></ol><p>Approval says the test works as described. It doesn’t show that people live longer.</p></section>
-  <div class="story-in questions"><div class="text"><h2>What does it do?</h2><p>It checks one blood sample for a signal that many cancers share. GRAIL, the US company behind it, says it covers about 100 types. If it finds a signal, it also predicts where in the body the cancer started. It’s approved for people aged 50 and over who aren’t already being checked for cancer.</p><h2>So what’s good about it?</h2><p>It rarely raises a false alarm: 0.15% of the time in GRAIL’s North American trial. When it did find a signal, 77% of those people really had cancer.</p><h2>And the catch?</h2><p>In that same trial it found 35% of the cancers diagnosed within a year. It’s better at finding advanced cancers than early ones.</p><h2>Can it replace a mammogram?</h2><p>No. The FDA says it must be used alongside normal screening, not instead of it.</p><h2>Does it save lives?</h2><p>Nobody has shown that yet.</p><h2>Who will pay for it?</h2><p>For now, mostly the person taking it. GRAIL cut the price from $949 to $799 on the day of approval. FDA approval opens the way to wider insurance cover, including Medicare, and that’s the bigger prize.</p></div><figure class="chart"><figcaption>Out of every 100 cancers in the trial</figcaption><div class="bar"><span>Found by Galleri</span><b>35</b><div class="tube" aria-hidden="true"><i style="width:53.8%"></i></div></div><div class="bar"><span>Missed</span><b>65</b><div class="tube" aria-hidden="true"><i style="width:100.0%"></i></div></div><p class="key">Cancers diagnosed within 12 months. PATHFINDER 2 trial.</p></figure><div class="end"><p class="sources"><span>Sources</span><a href="https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/" target="_blank" rel="noopener">GRAIL announcement, 15 Dec 2026</a><a href="https://www.patientcareonline.com/view/fda-approves-first-multi-cancer-detection-blood-test-for-adults" target="_blank" rel="noopener">Patient Care on the FDA’s findings</a><a href="https://www.npr.org/2026/12/15/nx-s1-6071026/fda-approves-grails-multicancer-blood-test" target="_blank" rel="noopener">NPR, 15 Dec 2026</a></p>
+  <div class="story-in questions"><div class="text"><h2>What does it do?</h2><p>It checks one blood sample for a signal that many cancers share. GRAIL, the US company behind it, says it covers about 100 types. If it finds a signal, it also predicts where in the body the cancer started. It’s approved for people aged 50 and over who aren’t already being checked for cancer.</p><h2>So what’s good about it?</h2><p>It rarely raises a false alarm: 0.15% of the time in GRAIL’s North American trial. When it did find a signal, 77% of those people really had cancer.</p><h2>And the catch?</h2><p>In that same trial it found 35% of the cancers diagnosed within a year. It’s better at finding advanced cancers than early ones.</p><h2>Can it replace a mammogram?</h2><p>No. The FDA says it must be used alongside normal screening, not instead of it.</p><h2>Does it save lives?</h2><p>Nobody has shown that yet. A UK trial of about 142,000 people tested whether adding Galleri would cut the number of cancers found at stage 3 or 4. It didn’t, and that was the trial’s main goal. There were fewer stage 4 cancers among people offered the test, which is the result GRAIL points to.</p><h2>Who will pay for it?</h2><p>For now, mostly the person taking it. GRAIL cut the price from $949 to $799 on the day of approval. FDA approval opens the way to wider insurance cover, including Medicare, and that’s the bigger prize.</p></div><figure class="chart"><figcaption>Out of every 100 cancers in the trial</figcaption><div class="bar"><span>Found by Galleri</span><b>35</b><div class="tube" aria-hidden="true"><i style="width:53.8%"></i></div></div><div class="bar"><span>Missed</span><b>65</b><div class="tube" aria-hidden="true"><i style="width:100.0%"></i></div></div><p class="key">Cancers diagnosed within 12 months. PATHFINDER 2 trial.</p></figure><div class="end"><p class="sources"><span>Sources</span><a href="https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/" target="_blank" rel="noopener">GRAIL announcement, 15 Dec 2026</a><a href="https://www.patientcareonline.com/view/fda-approves-first-multi-cancer-detection-blood-test-for-adults" target="_blank" rel="noopener">Patient Care on the FDA’s findings</a><a href="https://www.qmul.ac.uk/news/latest-news/2026/medicine-and-dentistry/fmd/major-nhs-trial-provides-new-evidence-on-multi-cancer-blood-test.html" target="_blank" rel="noopener">Queen Mary University of London on the UK trial</a><a href="https://www.npr.org/2026/12/15/nx-s1-6071026/fda-approves-grails-multicancer-blood-test" target="_blank" rel="noopener">NPR, 15 Dec 2026</a></p>
   <button class="share" type="button" hidden>Copy link to this story</button></div></div>
 </article>
-<aside class="ask"><div class="wrap"><p>This one isn’t finished. Follow along to see how it ends.</p><a class="btn" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow Long Fuse</a></div></aside>
+<aside class="ask"><div class="wrap stack"><section class="signup" aria-labelledby="story-email-t"><h2 id="story-email-t">One email a week</h2>
+  <p>What moved from lab to market, who paid for it, and what’s due next. About three minutes, with every source linked.</p>
+  <form action="https://app.kit.com/forms/10377451/subscriptions" method="post"><label for="story-email">Your email</label><input id="story-email" type="email" name="email_address" autocomplete="email" required><button class="btn" type="submit">Sign up free</button></form>
+  <p class="small">You’ll get an email asking you to confirm. Unsubscribe any time. <a href="../privacy.html">Privacy</a></p></section><p class="also">Or <a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">follow on Instagram</a>.</p></div></aside>
 <a class="next wrap" href="cvr-explained.html"><span>Read next</span><b>A $6.4B payout vanished because a drug was 36 days late</b></a>
 </main>
 <footer class="foot">
@@ -46,12 +51,14 @@
     <p class="big">Long Fuse</p>
     <div class="foot-row">
       <p>From lab to market</p>
-      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a></p>
+      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a> <a href="../privacy.html">Privacy</a></p>
       <p>© 2026</p>
     </div>
     <p class="fine">For information only. Not medical or investment advice.</p>
   </div>
 </footer>
 <script src="../js/main.js?v=7"></script>
+<script src="../js/signup.js?v=7"></script>
+<script data-goatcounter="https://longfuse.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

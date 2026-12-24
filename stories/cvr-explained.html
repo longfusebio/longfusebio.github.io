@@ -16,6 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css?v=7">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="stylesheet" href="../css/signup.css?v=7">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +26,7 @@
   <nav aria-label="Main">
     <a href="../index.html#stories">Stories</a>
     <a href="../index.html#about">About</a>
-    <a class="follow" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow</a>
+    <a class="follow" data-join href="../join/">Sign up</a>
   </nav>
   <div class="burnline" aria-hidden="true"><i class="rest"></i><i class="spark"></i></div>
 </header>
@@ -38,7 +40,10 @@
   <div class="story-in essay"><div class="text"><p>In 2019, Bristol Myers Squibb bought a company called Celgene. Part of the price was a promise: $9 more for every share if three drugs were approved on time.</p><p>One of them had until 31 December 2020. The approval came on 5 February 2021, 36 days late, and the whole $6.4B was gone. A bank acting for the shareholders sued, saying the company hadn’t tried hard enough.</p><p>That kind of promise is called a CVR, or contingent value right. It means “we’ll pay you more later, but only if something happens”. Buyers like them because sellers are always surer about a drug than they are. A CVR lets both sides agree on a price today and settle the argument later.</p><p>There’s a new one to watch. AstraZeneca is paying $128 a share for Rhythm, about $10.1B. Another $14 a share, about $1.1B, depends on a regulatory target. That’s how $10.1B turns into “up to $11.2B” in a headline.</p><p>So when you see “up to”, ask what has to happen, and by when.</p></div><figure class="chart"><figcaption>What AstraZeneca might pay for Rhythm</figcaption><div class="bar"><span>If the deal closes</span><b>$10.1B</b><div class="tube" aria-hidden="true"><i style="width:90.2%"></i></div></div><div class="bar"><span>The headline number</span><b>$11.2B</b><div class="tube" aria-hidden="true"><i style="width:90.2%"></i><i class="x" style="width:9.8%"></i></div></div><p class="key"><i></i>Only paid if the target is met</p></figure><div class="end"><p class="sources"><span>Sources</span><a href="https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html" target="_blank" rel="noopener">AstraZeneca announcement, 15 Dec 2026</a><a href="https://www.biopharmadive.com/news/bristol-myers-shareholder-lawsuit-car-t/601295/" target="_blank" rel="noopener">BioPharma Dive on the lawsuit, 2021</a><a href="https://pharmaphorum.com/news/bms-celgene-merger-payout-evaporates-as-cvr-deadline-passes" target="_blank" rel="noopener">pharmaphorum on the missed deadline</a></p>
   <button class="share" type="button" hidden>Copy link to this story</button></div></div>
 </article>
-<aside class="ask"><div class="wrap"><p>Follow along for the next one.</p><a class="btn" href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Follow Long Fuse</a></div></aside>
+<aside class="ask"><div class="wrap stack"><section class="signup" aria-labelledby="story-email-t"><h2 id="story-email-t">One email a week</h2>
+  <p>What moved from lab to market, who paid for it, and what’s due next. About three minutes, with every source linked.</p>
+  <form action="https://app.kit.com/forms/10377451/subscriptions" method="post"><label for="story-email">Your email</label><input id="story-email" type="email" name="email_address" autocomplete="email" required><button class="btn" type="submit">Sign up free</button></form>
+  <p class="small">You’ll get an email asking you to confirm. Unsubscribe any time. <a href="../privacy.html">Privacy</a></p></section><p class="also">Or <a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">follow on Instagram</a>.</p></div></aside>
 <a class="next wrap" href="zaynich-wockhardt.html"><span>Read next</span><b>Why did Wockhardt spend 20 years on antibiotics when bigger companies quit?</b></a>
 </main>
 <footer class="foot">
@@ -46,12 +51,14 @@
     <p class="big">Long Fuse</p>
     <div class="foot-row">
       <p>From lab to market</p>
-      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a></p>
+      <p><a href="https://www.instagram.com/longfuse.bio/" target="_blank" rel="noopener">Instagram</a> <a href="https://ig.me/m/longfuse.bio" target="_blank" rel="noopener">Report a mistake</a> <a href="../privacy.html">Privacy</a></p>
       <p>© 2026</p>
     </div>
     <p class="fine">For information only. Not medical or investment advice.</p>
   </div>
 </footer>
 <script src="../js/main.js?v=7"></script>
+<script src="../js/signup.js?v=7"></script>
+<script data-goatcounter="https://longfuse.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
