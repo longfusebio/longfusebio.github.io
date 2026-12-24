@@ -6,4 +6,13 @@
     for (const [k, v] of tags) u.searchParams.set(k, v);
     a.href = u;
   }
+
+  // Tell Kit which page and link the sign-up came from, using the same field names as Kit's own form script
+  for (const f of document.querySelectorAll(".signup form")) {
+    for (const [k, v] of [["referrer", document.referrer], ["host", location.href], ["search", location.search]]) {
+      const i = document.createElement("input");
+      i.type = "hidden"; i.name = k; i.value = v;
+      f.append(i);
+    }
+  }
 }
