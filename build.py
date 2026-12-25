@@ -70,6 +70,8 @@ def chart(c):
     return f'<figure class="chart"><figcaption>{e(c["caption"])}</figcaption>{rows}<p class="key">{"<i></i>" if any(x for _, _, x in c["rows"]) else ""}{e(c["key"])}</p></figure>'
 
 ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B1220'/%3E%3Cpath d='M4 16h12' stroke='%235B6474' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M20 16h8' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='17' cy='16' r='5' fill='%233DDC97'/%3E%3C/svg%3E"
+# Google Search Console checks this on the homepage. Removing it ends our access there
+GOOGLE = '\n<meta name="google-site-verification" content="DuUKHpxDLscwSrGB3uzA3lu4HQUC2WPHMxhrac0OMNM">'
 WHAT = "Health science, from lab to market."
 LEDE = ("Short videos and explainers" if any(s["video"] for s in ready) else "Short explainers") + " on biotech, medtech, pharma and supplements, with every source linked."
 
@@ -94,7 +96,7 @@ def page(root, title, desc, img, path, main, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
-<link rel="canonical" href="{D["site"]}/{path}">
+<link rel="canonical" href="{D["site"]}/{path}">{GOOGLE if path == "" else ""}
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F7F6F1">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B1220">
 <meta property="og:site_name" content="Long Fuse">
