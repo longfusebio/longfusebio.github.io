@@ -48,13 +48,12 @@ a{color:var(--link);text-underline-offset:4px}
 .burnline .spark{width:10px;height:10px;margin:-5px 0 0 -5px;box-shadow:none}
 .burnline .spark::after{inset:-5px}
 
-/* hero: what this is on the left, the latest story on the right */
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px clamp(32px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,80px) clamp(48px,7vw,88px)}
-.hero h1{font-size:clamp(44px,6.6vw,84px);line-height:.98;letter-spacing:-.03em}
+/* homepage top: one line on what this is, then the latest story */
+.what{text-wrap:pretty;font:500 17px/1.45 Inter,sans-serif;letter-spacing:0;color:var(--mute);padding-top:28px;max-width:none}
+.lead{padding-block:clamp(24px,3.5vw,44px) clamp(48px,6vw,80px)}
 .lede{font-size:clamp(19px,1.8vw,22px);line-height:1.45;max-width:36ch;margin-top:22px}
 .latest{position:relative}
-.latest h2{font-size:clamp(28px,3vw,38px);line-height:1.08;margin-top:10px}
-.flag{font-weight:600;margin-bottom:6px}
+.latest h2{font-size:clamp(44px,6.6vw,84px);line-height:.98;letter-spacing:-.03em;max-width:17ch;margin-top:12px}
 .latest h2 a,.item :is(h2,h3) a,.row h3 a{color:inherit;text-decoration:none}
 .latest h2 a::after,.item :is(h2,h3) a::after,.row h3 a::after{content:"";position:absolute;inset:0}
 .latest:hover .go,.item:hover h3,.row:hover h3{text-decoration:underline}
@@ -175,15 +174,13 @@ a{color:var(--link);text-underline-offset:4px}
   .journey ol{flex-direction:column;gap:18px;margin-top:18px}
   .journey li,.journey li:last-child,.journey li:not(:first-child):not(:last-child){text-align:left;font-size:16px}
 
-  .hero,.plain,.story-in,.about-in{grid-template-columns:minmax(0,1fr)}
+  .plain,.story-in,.about-in{grid-template-columns:minmax(0,1fr)}
   .story-in .chart{position:static}
   .item{padding-block:24px}
   .row:nth-last-child(2){border-bottom:1px solid var(--ash)}
-  .hero{gap:36px;padding-block:36px 44px}
-  .hero h1{font-size:clamp(42px,12.6vw,56px)}
   .lede{margin-top:16px;max-width:none}
-  .latest{border-top:4px solid var(--text);padding-top:20px}
-  .latest h2{font-size:32px}
+  .what{padding-top:20px;font-size:16px}
+  .latest h2{font-size:clamp(36px,11vw,56px)}
   .topics a{grid-template-columns:minmax(0,1fr)}
   .story-in .chart,.story-in .end{grid-column:auto;grid-row:auto}
   .chartfirst .chart{order:-1}
@@ -202,7 +199,7 @@ a{color:var(--link);text-underline-offset:4px}
 .take{margin-top:28px;font-size:20px;line-height:1.5}.take span{display:block;font:800 18px var(--head);margin-top:4px}
 .take b{display:block;font:800 24px/1.2 var(--head);margin-bottom:6px}
 .foot-row p:nth-child(2){flex-wrap:wrap;gap:0 28px}
-.more{margin-top:24px}.more a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link)}
+.more{margin-top:24px}.more{display:flex;flex-wrap:wrap;gap:0 28px}.more a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link)}
 .dates{list-style:none;padding:0;margin:28px 0;max-width:62ch}
 .dates li{display:grid;gap:2px;padding:18px 0;border-top:1px solid var(--ash)}
 .dates b{font:800 22px/1.2 var(--head)}.dates a{display:inline-flex;align-items:center;min-height:44px;width:max-content}
@@ -210,3 +207,6 @@ a{color:var(--link);text-underline-offset:4px}
 .photo{margin:28px 0}.photo img{display:block;width:100%;height:auto}
 .photo figcaption{font-size:15px;line-height:1.5;margin-top:10px}.photo figcaption span{display:block;opacity:.8}.photo figcaption a{color:inherit;text-decoration:underline}
 .photo+p{margin-top:0}
+.meta a{color:inherit;text-underline-offset:3px}
+.home-signup{padding-top:20px}.earlier .plain{border-top:0}
+.all .meta b{display:inline}.others.top{border-top:0;padding-top:0;margin:16px 0 28px}
