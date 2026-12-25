@@ -49,7 +49,7 @@ a{color:var(--link);text-underline-offset:4px}
 .burnline .spark::after{inset:-5px}
 
 /* homepage top: one line on what this is, then the latest story */
-.what{text-wrap:pretty;font:500 18px/1.35 var(--head);letter-spacing:-.005em;color:var(--text);padding-top:28px;max-width:none}
+.what{text-wrap:pretty;font:500 18px/1.35 var(--head);letter-spacing:-.005em;color:var(--mute);padding-top:28px;max-width:none}
 .lead{padding-block:clamp(24px,3.5vw,44px) clamp(48px,6vw,80px)}
 .lede{font-size:clamp(19px,1.8vw,22px);line-height:1.45;max-width:36ch;margin-top:22px}
 .latest{position:relative}
