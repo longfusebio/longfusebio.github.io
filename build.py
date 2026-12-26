@@ -88,6 +88,7 @@ def page(root, title, desc, img, path, main, extra=""):
     home = root + "index.html"
     ig = e(D["instagram"])
     li = f' <a href="{e(D["linkedin"])}" target="_blank" rel="noopener">LinkedIn</a>' if D.get("linkedin") else ""
+    yt = f' <a href="{e(D["youtube"])}" target="_blank" rel="noopener">YouTube</a>' if D.get("youtube") else ""
     wrong = f"mailto:{e(CONTACT)}?subject=Mistake%20on%20Long%20Fuse" if CONTACT else e(D["message"])
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -134,7 +135,7 @@ def page(root, title, desc, img, path, main, extra=""):
     <p class="big">Long Fuse</p>
     <div class="foot-row">
       <p>From lab to market</p>
-      <p><a href="{ig}" target="_blank" rel="noopener">Instagram</a>{li} <a href="{root}coming-up.html">Coming up</a> <a href="{root}how-i-check.html">How I check things</a> <a href="{wrong}">Report a mistake</a>{f' <a href="{root}privacy.html">Privacy</a>' if EXTRA else ""}{f' <a href="{root}impressum.html">Impressum</a>' if ADDRESS else ""}</p>
+      <p><a href="{ig}" target="_blank" rel="noopener">Instagram</a>{li}{yt} <a href="{root}coming-up.html">Coming up</a> <a href="{root}how-i-check.html">How I check things</a> <a href="{wrong}">Report a mistake</a>{f' <a href="{root}privacy.html">Privacy</a>' if EXTRA else ""}{f' <a href="{root}impressum.html">Impressum</a>' if ADDRESS else ""}</p>
       <p>© {TODAY[:4]}</p>
     </div>
     <p class="fine">For information only. Not medical or investment advice.</p>
