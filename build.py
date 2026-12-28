@@ -82,7 +82,14 @@ def head(root):
 
 def tail(root):
     out = f'\n<script src="{root}js/signup.js?v={V}"></script>' if SIGNUP else ""
-    return out + (f'\n<script data-goatcounter="https://{COUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if COUNTER else "")
+    return out + (f'\n<script data-goatcounter="https://{COUNTER}.goatcounter.com/count" async src="{root}js/count.js?v={V}"></script>' if COUNTER else "")
+
+# Browsers only run code and load files from this site. The one outside address is the visitor counter's.
+# js/count.js is our own copy of GoatCounter's script, so nobody else can change what runs here.
+# No form-action rule on purpose: Kit's sign-up can pass through its own pages, and a wrong rule would block sign-ups.
+_gc = f" https://{COUNTER}.goatcounter.com" if COUNTER else ""
+SAFE = (f"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:{_gc}; "
+        f"connect-src 'self'{_gc}; object-src 'none'; base-uri 'self'")
 
 def page(root, title, desc, img, path, main, extra=""):
     home = root or "./"  # not index.html: Google counts that as a second homepage
@@ -94,6 +101,7 @@ def page(root, title, desc, img, path, main, extra=""):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{SAFE}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
