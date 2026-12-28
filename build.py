@@ -36,7 +36,7 @@ def meta(s):
     when = f'<time datetime="{s["date"]}">{d.day} {d:%b %Y}</time>' if is_out(s) else ""
     return f'<p class="meta"><b>{TOPICS[s["pillar"]][0]}</b>{when}<span>{max(1, round(words / 220))} min read</span></p>'
 
-def why(s): return "" if not s["why"] else f'<p class="matters"><b>Why it matters</b> {e(s["why"])}</p>'
+def why(s): return "" if not s["why"] else f'<p class="matters">{e(s["why"])}</p>'
 
 def fuse(f):
     # "done" = how many steps have already happened. The spark sits between the last one done and the next.
@@ -206,7 +206,7 @@ def checks():
     return f'''<section class="page wrap"><h1>How I check things</h1><div class="body">
 <h2>Sources</h2><p>Every story links to its sources, starting with the original document where there is one. A company’s announcement is the company’s side of the story, so I say when a claim comes from the company.</p>
 <h2>Numbers</h2><p>Numbers come from the sources linked in the story. If I’ve worked one out myself, I say so.</p>
-<h2>Opinions</h2><p>“Why it matters” and “My read” are my opinion. I won’t tell you what to buy, sell or take.</p>
+<h2>Opinions</h2><p>“My read” is my opinion. I won’t tell you what to buy, sell or take.</p>
 <h2>AI</h2><p>I use AI tools to help with research, drafting and building this site. The opinions under “My read” are my own, and I’m responsible for everything published here.</p>
 <h2>Mistakes</h2><p>If I’ve got something wrong, {mail}. I’ll fix it and say so at the end of the story.</p></div></section>'''
 
