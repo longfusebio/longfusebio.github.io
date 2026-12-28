@@ -55,6 +55,8 @@ def fuse(f):
 
 def now(f):
     # Homepage only: where the story is today, in one line. The full timeline is on the story page
+    # "home": false in stories.json hides it, for a timeline about something other than the headline (like insulin under a malaria story)
+    if f.get("home") is False: return ""
     k, st = f["done"], f["steps"]
     ends = [("So far", st[k - 1])] + ([("Next", st[k])] if k < len(st) else [])
     cells = "".join(f'<p><b>{w}: {e(t)}</b>{e(d)}</p>' for w, (t, d) in ends)
