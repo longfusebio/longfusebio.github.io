@@ -85,7 +85,7 @@ def tail(root):
     return out + (f'\n<script data-goatcounter="https://{COUNTER}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if COUNTER else "")
 
 def page(root, title, desc, img, path, main, extra=""):
-    home = root + "index.html"
+    home = root or "./"  # not index.html: Google counts that as a second homepage
     ig = e(D["instagram"])
     li = f' <a href="{e(D["linkedin"])}" target="_blank" rel="noopener">LinkedIn</a>' if D.get("linkedin") else ""
     yt = f' <a href="{e(D["youtube"])}" target="_blank" rel="noopener">YouTube</a>' if D.get("youtube") else ""
