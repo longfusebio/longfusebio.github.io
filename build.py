@@ -4,7 +4,7 @@ A story joins the lists on its date, and the newest leads the homepage. Every re
 import json, html, os, pathlib, datetime
 here = pathlib.Path(__file__).parent
 D = json.loads((here / "stories.json").read_text())
-V = "11"  # raise after changing css or js, so browsers fetch the new file
+V = "12"  # raise after changing css or js, so browsers fetch the new file
 e = lambda s: html.escape(str(s), quote=True)
 TOPICS = {"news": ("The News", "Deals, approvals and trial results, and who wins or loses."),
           "how": ("How It Works", "The business side explained: funding, pricing, patents, deal terms."),
@@ -249,9 +249,9 @@ def story(s, i):
     src = "".join(f'<a href="{e(u)}" target="_blank" rel="noopener">{e(n)}</a>' for n, u in s["sources"])
     more = f'''<a class="next wrap" href="{nxt["slug"]}.html"><span>Read next</span><b>{e(nxt["title"])}</b></a>''' if nxt is not s else ""
     return f'''<article class="story wrap">
-  {meta(s)}
   <h1>{e(s["title"])}</h1>
   <p class="intro">{e(s["intro"])}</p>
+  {meta(s)}
   {why(s)}{video}
   {fuse(s["fuse"]) if s.get("fuse") else ""}
   <div class="story-in {s["shape"]}"><div class="text">{body}</div>{chart(s["chart"]) if s.get("chart") else ""}<div class="end"><p class="sources"><span>Source{"s" if len(s["sources"]) > 1 else ""}</span>{src}</p>{fixes(s)}
@@ -261,12 +261,12 @@ def story(s, i):
 {more}'''
 
 def item(s, root, h):
-    return f'<article class="item">{meta(s)}<{h}><a href="{root}stories/{s["slug"]}.html">{e(s["title"])}</a></{h}><p class="intro">{e(s["intro"])}</p></article>'
+    return f'<article class="item"><{h}><a href="{root}stories/{s["slug"]}.html">{e(s["title"])}</a></{h}><p class="intro">{e(s["intro"])}</p>{meta(s)}</article>'
 
 def home():
     # News first: one small line says what this is, then the latest story leads. The full list lives on /stories/
     first, rest = ready[0], ready[1:9]
-    rows = "".join(f'<article class="row">{meta(s)}<h3><a href="stories/{s["slug"]}.html">{e(s["title"])}</a></h3></article>' for s in rest[2:])
+    rows = "".join(f'<article class="row"><h3><a href="stories/{s["slug"]}.html">{e(s["title"])}</a></h3>{meta(s)}</article>' for s in rest[2:])
     earlier = f'<h2>Earlier</h2><div class="plain">{rows}</div>' if rows else ""
     topics = "<ul>" + "".join(f'<li><a href="topics/{k}.html"><b>{n}</b><span>{d}</span></a></li>' for k, (n, d) in TOPICS.items()) + "</ul>"
     cta = '<a class="btn" data-join href="join/">Get the email</a>' if SIGNUP else f'<a class="btn" href="{e(D["instagram"])}" target="_blank" rel="noopener">Follow on Instagram</a>'
@@ -274,9 +274,9 @@ def home():
     return f'''<div class="wrap"><h1 class="what">{WHAT}</h1></div>
 <section class="lead wrap" aria-label="Latest story">
   <article class="latest">
-    {meta(first)}
     <h2><a href="stories/{first["slug"]}.html">{e(first["title"])}</a></h2>
     <p class="intro">{e(first["intro"])}</p>
+    {meta(first)}
     {now(first["fuse"])}
     <p class="go" aria-hidden="true">Read the story</p>
   </article>
@@ -306,7 +306,7 @@ def lost():
 
 def topic(k):
     # One page per topic, listing every story in it, newest first
-    rows = "".join(f'<article class="item">{meta(s)}<h2><a href="../stories/{s["slug"]}.html">{e(s["title"])}</a></h2><p class="intro">{e(s["intro"])}</p></article>' for s in ready if s["pillar"] == k)
+    rows = "".join(f'<article class="item"><h2><a href="../stories/{s["slug"]}.html">{e(s["title"])}</a></h2><p class="intro">{e(s["intro"])}</p>{meta(s)}</article>' for s in ready if s["pillar"] == k)
     if not rows:
         soon = [s["date"] for s in every if s["pillar"] == k]
         rows = f'<p class="intro">The first story here is coming on {day(min(soon))}.</p>' if soon else '<p class="intro">The first story here is on its way.</p>'
